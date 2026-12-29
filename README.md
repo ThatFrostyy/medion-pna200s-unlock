@@ -22,8 +22,6 @@ Flashing can permanently break your device. You do this at your own risk.
 - **Never choose `7=Format FLASH for BINFS`** in the blue menu, or anything with `UBOOT`.
 - Medion's automatic navigation install from the SD card no longer works afterwards.
 
-**Status:** the ROM patch has been flashed and booted on one MDPNA 200S. `Buttons.exe` has been tested in a simulator, with only an earlier version tried on the device.
-
 ## 1. Make the unlocked image
 
 The ROM itself is not in this repository, because it contains Windows CE and Medion software that is not ours to share. You need your own copy of the original PNA 200S / 250T `winceimg.bin` (16,291,672 bytes). Its SHA-256 is:
