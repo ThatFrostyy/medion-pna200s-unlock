@@ -1,0 +1,4 @@
+# ROM images contain copyrighted software, do not upload them
+winceimg*.bin
+*.nb0
+__pycache__/
