@@ -1,4 +1,8 @@
-# ROM images contain copyrighted software, do not upload them
-winceimg*.bin
+# never publish the ROM or files taken from the device
 *.nb0
+winceimg*
+*.CAB
+*.cab
+/extras/*
+!/extras/README.md
 __pycache__/

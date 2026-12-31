@@ -1,0 +1,43 @@
+QUICK GUIDE
+
+SHORTCUT MENUS
+Hold down a button that is assigned to Alt, and then tap an item.
+
+BUTTONS
+Start > Settings > Control Panel > Buttons
+- Buttons: assigns an action to each side button.
+- Options: turns custom actions, the volume slider and sounds on or off.
+- Keys: locks Alt, Ctrl and Shift with one press, and sets the repeat delay and rate. A yellow label shows which keys are locked. Tap it to release them.
+- Schemes: assigns actions to all side buttons at once.
+- Test: identifies a button.
+Tap OK to save your changes. Tap X to cancel.
+
+VOLUME
+Assign Volume up and Volume down to two buttons. You can also drag the slider that appears.
+
+BATTERY
+Start > Settings > Control Panel > Power > Battery
+Shows or hides the battery icon and percentage on the taskbar.
+
+WALLPAPER
+Start > Settings > Control Panel > Display > Background
+Select a picture from the list.
+
+COMMAND PROMPT
+Start > Programs > System Tools > Command Prompt
+Type help for a list of commands, or help copy for one command.
+
+REGISTRY EDITOR
+Start > Programs > System Tools > Registry Editor
+Caution: incorrect changes can stop Windows from working.
+
+GAMES
+Start > Programs > Games
+- Solitaire: build four piles by suit, from ace to king. In the columns, build down in alternating colors.
+- FreeCell: the same goal. Each free cell holds one card.
+- Minesweeper: a number shows how many mines touch that square. To mark a mine, hold down the stylus on a square.
+
+STORAGE
+- Storage Card: programs, music and pictures.
+- My Flash Disk: small programs and saved files (about 8 MB).
+- All other folders are erased by a hard reset or an empty battery.
